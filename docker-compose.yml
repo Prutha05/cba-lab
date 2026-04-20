@@ -1,0 +1,7 @@
+version: '3'
+
+services:
+  sum-service:
+    build: .
+    ports:
+      - "5000"
